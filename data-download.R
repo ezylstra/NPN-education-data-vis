@@ -20,7 +20,8 @@ si_dl <- npn_download_status_data(
   additional_fields = c("observedby_person_id",
                         "partner_group",
                         "site_name",
-                        "pheno_class_id")) %>% 
+                        "pheno_class_id",
+                        "plant_nickname")) %>% 
   data.frame()
 
 # Filter out animals & sites visited rarely
